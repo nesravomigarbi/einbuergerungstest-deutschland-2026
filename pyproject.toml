@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "einbuergerungstest-deutschland"
+version = "1.0.0"
+description = "Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV."
+readme = "PACKAGE_README.md"
+license = "CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Nesra Vomigarbi" }]
+maintainers = [{ name = "Nesra Vomigarbi" }]
+keywords = ["Einbürgerungstest", "Leben in Deutschland", "German citizenship test", "naturalisation", "Einbürgerung", "BAMF", "Destatis", "open data", "Germany", "dataset"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Natural Language :: German",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Topic :: Sociology",
+  "Typing :: Typed",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://einbuergerungstest-pruefung.de/en/"
+Repository = "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026"
+Documentation = "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026#readme"
+"Bug Tracker" = "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026/issues"
+DOI = "https://doi.org/10.5281/zenodo.24777935"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/einbuergerungstest_deutschland", "data/*.csv", "tests", "PACKAGE_README.md", "LICENSE", "CITATION.cff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/einbuergerungstest_deutschland"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "einbuergerungstest_deutschland/data"

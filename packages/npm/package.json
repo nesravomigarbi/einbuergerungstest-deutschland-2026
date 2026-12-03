@@ -1,0 +1,59 @@
+{
+  "name": "einbuergerungstest-deutschland",
+  "version": "1.0.0",
+  "description": "Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV.",
+  "author": {
+    "name": "Nesra Vomigarbi",
+    "url": "https://einbuergerungstest-pruefung.de/en/"
+  },
+  "license": "CC-BY-4.0",
+  "homepage": "https://einbuergerungstest-pruefung.de/en/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026/issues"
+  },
+  "keywords": [
+    "einbuergerungstest",
+    "leben-in-deutschland",
+    "germany",
+    "naturalisation",
+    "citizenship",
+    "bamf",
+    "destatis",
+    "open-data",
+    "dataset",
+    "Einbürgerungstest",
+    "Leben in Deutschland"
+  ],
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js",
+      "require": "./src/index.cjs"
+    },
+    "./data/*": "./data/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "data",
+    "types",
+    "LICENSE",
+    "README.md",
+    "CITATION.cff"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/test.js"
+  }
+}

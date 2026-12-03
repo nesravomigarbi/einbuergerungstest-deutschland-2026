@@ -1,0 +1,65 @@
+{
+  "title": "German Naturalisation Test 2026 (Einbürgerungstest / Leben in Deutschland): Official 460-Question Catalogue and Naturalisation Statistics 2025",
+  "title_de": "Einbürgerungstest 2026 (Leben in Deutschland): offizieller Fragenkatalog mit 460 Fragen und Einbürgerungsstatistik 2025",
+  "short_description": "Tidy CSV tables of the official question catalogue for Germany's Einbürgerungstest and the test \"Leben in Deutschland\" (460 questions: 300 nationwide and 160 state-specific, 10 per Land), the legal test rules (EinbTestV), BAMF results of the Leben-in-Deutschland test 2009–2025, and Destatis naturalisation statistics: 1981–2025 series, 2025 by Land, nationality, sex, age, legal basis and length of residence, plus applications and procedures 2025. Every value has a source and a check date. Answers are not included.",
+  "description": "Anyone who applies for German citizenship by naturalisation must prove knowledge of the legal and social order with the Einbürgerungstest (33 questions, 60 minutes, at least 17 correct) or an equivalent proof. The Federal Office for Migration and Refugees (BAMF) publishes the full catalogue from which the test papers are drawn: 300 nationwide questions and 160 state-specific questions (10 for each of the 16 Länder), valid as of 7 May 2025. This dataset puts all 460 questions in one machine-readable table with stable IDs, PDF page numbers, a content key and flags for image questions and repeated wording. It adds the test rules from the Einbürgerungstestverordnung, BAMF figures on the closely related test \"Leben in Deutschland\" (2009–2025; in 2025: 318,633 participants, 272,727 with at least 17 points), and the official Destatis naturalisation statistics: the series 1981–2025 (333,343 naturalisations in 2025), 2025 by Land, former nationality, sex, age, legal basis and length of residence, and the new 2025 statistics on applications (469,597) and procedure outcomes (372,127). Compiled by Nesra Vomigarbi for einbuergerungstest-pruefung.de, an independent exam-preparation site not affiliated with any German authority.",
+  "keywords": [
+    "Einbürgerungstest",
+    "Leben in Deutschland",
+    "German citizenship test",
+    "naturalisation Germany",
+    "Einbürgerung",
+    "Gesamtfragenkatalog",
+    "BAMF",
+    "Destatis",
+    "Einbürgerungsstatistik",
+    "Staatsangehörigkeitsrecht",
+    "citizenship test",
+    "integration test",
+    "immigration Germany",
+    "open data",
+    "Germany"
+  ],
+  "author": {
+    "name": "Nesra Vomigarbi",
+    "affiliation": "Einbürgerungstest Prüfung (einbuergerungstest-pruefung.de)"
+  },
+  "publisher_brand": "Einbürgerungstest Prüfung",
+  "website": "https://einbuergerungstest-pruefung.de/",
+  "related_pages": [
+    "https://einbuergerungstest-pruefung.de/einbuergerungstest/fragen/",
+    "https://einbuergerungstest-pruefung.de/einbuergerungstest/online-ueben/"
+  ],
+  "license": "CC-BY-4.0",
+  "license_note": "Compilation, keys, flags and derived tables: CC BY 4.0. Question texts: official work of the Federal Republic (Anlage 1 EinbTestV, § 5 Abs. 1 UrhG) as published by BAMF. Destatis figures: attribution to the Statistisches Bundesamt (Destatis), Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0) / \"mit Quellenangabe gestattet\"; figures were reformatted, not changed.",
+  "language": [
+    "de",
+    "en"
+  ],
+  "version": "1.0.0",
+  "date_checked": "2026-12-03",
+  "temporal_coverage": "1981/2026",
+  "spatial_coverage": "Germany",
+  "upload_type": "dataset",
+  "files": [
+    "data/einbuergerungstest_fragen_offiziell.csv",
+    "data/einbuergerungstest_fragenkatalog_uebersicht.csv",
+    "data/einbuergerungstest_fakten.csv",
+    "data/lid_test_ergebnisse_2009_2025.csv",
+    "data/bevoelkerung_auslaender_einbuergerungen_1961_2025.csv",
+    "data/einbuergerungen_bundeslaender_2021_2025.csv",
+    "data/einbuergerungen_staatsangehoerigkeit_2021_2025.csv",
+    "data/einbuergerungen_2025_bundesland_staatsangehoerigkeit_geschlecht.csv",
+    "data/einbuergerungen_2025_rechtsgrund.csv",
+    "data/einbuergerungen_2025_aufenthaltsdauer.csv",
+    "data/einbuergerungen_2025_alter_geschlecht.csv",
+    "data/antraege_verfahren_einbuergerungen_2025_laender.csv",
+    "data/verfahrenserledigungen_2025_laender_art.csv",
+    "data/quellen.csv",
+    "README.md"
+  ],
+  "suggested_citation": "Vomigarbi, N. (2026). German Naturalisation Test 2026 (Einbürgerungstest / Leben in Deutschland): Official 460-Question Catalogue and Naturalisation Statistics 2025 (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24777935",
+  "doi": "10.5281/zenodo.24777935",
+  "concept_doi": "10.5281/zenodo.24777934",
+  "zenodo_url": "https://zenodo.org/records/24777935"
+}

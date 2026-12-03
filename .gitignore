@@ -1,0 +1,11 @@
+**/dist/
+**/target/
+**/*.tgz
+**/*.gem
+**/*.crate
+**/__pycache__/
+**/*.egg-info/
+**/.pytest_cache/
+**/node_modules/
+**/Cargo.lock
+.DS_Store

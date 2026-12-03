@@ -1,0 +1,21 @@
+[package]
+name = "einbuergerungstest-deutschland"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.63"
+description = "Official Einbürgerungstest / Leben in Deutschland question catalogue (460 questions) and Destatis naturalisation statistics 2025 as CSV."
+license = "CC-BY-4.0"
+authors = ["Nesra Vomigarbi"]
+homepage = "https://einbuergerungstest-pruefung.de/en/"
+repository = "https://github.com/nesravomigarbi/einbuergerungstest-deutschland-2026"
+documentation = "https://docs.rs/einbuergerungstest-deutschland"
+readme = "README.md"
+keywords = ["einbuergerungstest", "germany", "naturalisation", "open-data", "dataset"]
+categories = ["science"]
+include = ["src/**/*", "data/**/*", "README.md", "LICENSE", "CITATION.cff"]
+
+[dependencies]
+
+[lib]
+name = "einbuergerungstest_deutschland"
+path = "src/lib.rs"

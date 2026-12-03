@@ -1,0 +1,19 @@
+bereich,bundesland,teil,anzahl_fragen,davon_mit_bild,fragen_pro_fragebogen,erste_frage_id,letzte_frage_id,quelle,abgerufen_am
+bundesweit,,I,300,9,30,DE-ALLG-001,DE-ALLG-300,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Baden-Württemberg,II,10,1,3,DE-Baden-Württemberg-01,DE-Baden-Württemberg-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Bayern,II,10,1,3,DE-Bayern-01,DE-Bayern-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Berlin,II,10,1,3,DE-Berlin-01,DE-Berlin-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Brandenburg,II,10,1,3,DE-Brandenburg-01,DE-Brandenburg-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Bremen,II,10,1,3,DE-Bremen-01,DE-Bremen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Hamburg,II,10,1,3,DE-Hamburg-01,DE-Hamburg-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Hessen,II,10,1,3,DE-Hessen-01,DE-Hessen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Mecklenburg-Vorpommern,II,10,1,3,DE-Mecklenburg-Vorpommern-01,DE-Mecklenburg-Vorpommern-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Niedersachsen,II,10,1,3,DE-Niedersachsen-01,DE-Niedersachsen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Nordrhein-Westfalen,II,10,1,3,DE-Nordrhein-Westfalen-01,DE-Nordrhein-Westfalen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Rheinland-Pfalz,II,10,1,3,DE-Rheinland-Pfalz-01,DE-Rheinland-Pfalz-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Saarland,II,10,1,3,DE-Saarland-01,DE-Saarland-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Sachsen,II,10,1,3,DE-Sachsen-01,DE-Sachsen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Sachsen-Anhalt,II,10,1,3,DE-Sachsen-Anhalt-01,DE-Sachsen-Anhalt-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Schleswig-Holstein,II,10,1,3,DE-Schleswig-Holstein-01,DE-Schleswig-Holstein-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+bundesland,Thüringen,II,10,1,3,DE-Thüringen-01,DE-Thüringen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025); Fragen je Fragebogen: EinbTestV § 1 Abs. 2 (33 = 30 + 3),2026-12-03
+gesamt,,,460,25,33,DE-ALLG-001,DE-Thüringen-10,BAMF Gesamtfragenkatalog (Stand 07.05.2025),2026-12-03
