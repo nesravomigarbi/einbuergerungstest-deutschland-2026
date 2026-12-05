@@ -131,6 +131,18 @@ Interactive practice tool built on this dataset: [Einbürgerungstest Prüfung](h
 
 Interaktives Übungstool auf Basis dieser Daten: [Einbürgerungstest Prüfung](https://einbuergerungstest-pruefung.de/)
 
+## Also available on
+
+- [Zenodo (DOI 10.5281/zenodo.24777935)](https://doi.org/10.5281/zenodo.24777935)
+- [Figshare (DOI 10.6084/m9.figshare.35204380)](https://doi.org/10.6084/m9.figshare.35204380)
+- [Mendeley Data (DOI 10.17632/jnc6hw9n46.1)](https://doi.org/10.17632/jnc6hw9n46.1)
+- [Hugging Face](https://huggingface.co/datasets/examen-civique-test/einbuergerungstest-deutschland-2026)
+- [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/german-naturalisation-test-2026-and-statistics)
+- [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/einbuergerungstest-de-2026)
+- [Wikidata (Q142367545)](https://www.wikidata.org/wiki/Q142367545)
+- [Observable](https://observablehq.com/@examen-civique-test/germany-naturalisations-2010-2025-and-the-einbuergerungstest-2026)
+- [Tableau Public](https://public.tableau.com/app/profile/nesra.vomigarbi/viz/Germanynaturalisations2010-2025-Einbuergerungstestdataset/Sheet1)
+
 ## Code packages
 
 The same CSV files are bundled, unchanged, in small loader packages (all CC BY 4.0, version 1.0.0):
